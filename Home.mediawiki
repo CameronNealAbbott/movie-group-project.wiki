@@ -1,0 +1,31 @@
+Hey Team 1...
+I believe that the project can be broken up generally as follows:
+
+* HTML / Template functionality
+* "Rent a Movie" div 
+* Search Bar
+* Photo div
+* "Sort by" div 
+* javaScript to switch between the views
+* grid css
+* list css
+* photo css
+* mobile testing
+
+Obviously, some of these are bigger than others, but as long as we split them up we may be able to avoid svn conflicts, and as long as it's done (well) and everybody puts in their fair share of time, we'll get some A's crackalackin.
+
+
+Here's the original recreation of what I wrote on paper and on here right before I revised it. In case it's helpful for conceptualization. 
+
+*Dynamic HTML (Setting up the template to read image data)
+*General Layout
+    -Rent a movie div
+        -Search bar 
+    -Sort by div
+        -icons
+    -Photo div                                        -Photo css
+         -grid css     | JS (to switch                    ...hover
+         -list css  <--|
+             -[ Title (date)
+                rating *stars*
+                description    ] -html & css
